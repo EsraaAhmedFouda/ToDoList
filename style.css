@@ -1,0 +1,13 @@
+li {
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(11, 54, 56);
+}
+
+.cont {
+    background-color: rgba(238, 111, 210, 0.651);
+    margin: 5px;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
